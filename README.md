@@ -6,7 +6,7 @@ Terminal-style portfolio of a 2nd-year Informatique de gestion student and web d
 
 **👉 https://taha-soltani.vercel.app**
 
-Also on GitHub Pages: https://larnibo.github.io/Portfolio/
+Also on GitHub Pages: [https://larnibo.github.io/Portfolio/](https://larnibo.github.io/ArtisanBoost-Avec-Portfolio/)
 
 ## Projects
 
