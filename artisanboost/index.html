@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ArtisanBoost · Campagnes réseaux sociaux pour les artisans tunisiens</title>
+<meta name="description" content="ArtisanBoost aide les artisans tunisiens à créer des campagnes Instagram, Facebook et TikTok en quelques minutes : trois agents IA (Stratège, Rédacteur, Contrôleur) et une base RAG, avec validation par l'artisan.">
+<meta name="theme-color" content="#1F5FA8">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700&family=Nunito:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#demo" data-i18n="skip">Aller à la démo</a>
+
+<header class="top zellij">
+  <div class="wrap top-in">
+    <a class="logo" href="#top" aria-label="ArtisanBoost">
+      <svg class="khamsa" viewBox="0 0 32 32" aria-hidden="true"><path d="M8.5 29C5.6 27.2 4.6 23.6 4.6 20v-6.6a1.9 1.9 0 0 1 3.8 0V18h1.1V6.4a1.9 1.9 0 0 1 3.8 0V16h1.1V4.3a1.9 1.9 0 0 1 3.8 0V16h1.1V6.4a1.9 1.9 0 0 1 3.8 0V18h1.1v-4.6a1.9 1.9 0 0 1 3.8 0V20c0 3.6-1 7.2-3.9 9z" fill="currentColor"/><circle cx="16" cy="22.4" r="2.6" fill="#FBF8F3"/><circle cx="16" cy="22.4" r="1.2" fill="#2BA39B"/></svg>
+      <span>Artisan<b>Boost</b></span>
+    </a>
+    <nav class="menu" aria-label="Menu">
+      <a href="#demo" data-i18n="nav_demo">Démo</a>
+      <a href="#how" data-i18n="nav_how">Comment ça marche</a>
+      <a href="#atelier" data-i18n="nav_atelier">L'atelier (RAG)</a>
+      <a href="#projet" data-i18n="nav_projet">Le projet</a>
+    </nav>
+    <div class="langs" role="group" aria-label="Langue / اللغة">
+      <button type="button" data-lang="fr" class="on">FR</button>
+      <button type="button" data-lang="ar">عربي</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div class="hero-txt">
+        <p class="kicker" data-i18n="hero_kicker">Marhba bik ! · Pour les artisans tunisiens</p>
+        <h1 data-i18n="hero_title">Votre campagne réseaux sociaux, prête en quelques minutes.</h1>
+        <p class="lead" data-i18n="hero_lead">Choisissez un produit, un objectif, un public et une plateforme. Trois agents IA préparent la campagne, vérifient chaque prix et chaque promesse dans votre catalogue, et vous validez avant de publier.</p>
+        <div class="cta">
+          <a class="btn btn-blue" href="#demo"><span aria-hidden="true">▶</span> <span data-i18n="hero_cta">Essayer la démo</span></a>
+          <a class="btn btn-terra" href="#how"><span aria-hidden="true">?</span> <span data-i18n="hero_cta2">Comment ça marche</span></a>
+        </div>
+        <ul class="stats">
+          <li><b>3</b><span data-i18n="stat1">agents IA</span></li>
+          <li><b>0</b><span data-i18n="stat2">prix inventé</span></li>
+          <li><b>100 %</b><span data-i18n="stat3">validé par l'artisan</span></li>
+        </ul>
+        <p class="note"><span aria-hidden="true">ⓘ</span> <span data-i18n="hero_note">Démo avec des données fictives · ArtisanBoost ne publie jamais à votre place.</span></p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 260 330" class="door">
+          <path d="M20 330V120a110 110 0 0 1 220 0v210z" fill="#E9DFD0"/>
+          <path d="M38 330V124a92 92 0 0 1 184 0v206z" fill="#1F5FA8"/>
+          <path d="M130 34v296" stroke="#174C88" stroke-width="4"/>
+          <g fill="#F2D9A6">
+            <circle cx="130" cy="58" r="5"/><circle cx="96" cy="70" r="4"/><circle cx="164" cy="70" r="4"/>
+            <circle cx="72" cy="96" r="4"/><circle cx="188" cy="96" r="4"/>
+            <circle cx="60" cy="130" r="4"/><circle cx="200" cy="130" r="4"/>
+            <g id="studs"><circle cx="84" cy="150" r="4"/><circle cx="108" cy="150" r="4"/><circle cx="96" cy="170" r="4"/><circle cx="84" cy="190" r="4"/><circle cx="108" cy="190" r="4"/><circle cx="96" cy="210" r="5"/><circle cx="84" cy="230" r="4"/><circle cx="108" cy="230" r="4"/><circle cx="96" cy="250" r="4"/></g>
+            <use href="#studs" x="70"/>
+          </g>
+          <circle cx="118" cy="200" r="7" fill="none" stroke="#F2D9A6" stroke-width="3"/>
+          <circle cx="142" cy="200" r="7" fill="none" stroke="#F2D9A6" stroke-width="3"/>
+          <path d="M60 280h140" stroke="#174C88" stroke-width="3"/>
+          <g transform="translate(130 98)"><path d="M0-18 5-5 18 0 5 5 0 18-5 5-18 0-5-5z" fill="#E3A33B"/><circle r="4" fill="#C8321E"/></g>
+        </svg>
+        <div class="bubble b1"><span aria-hidden="true">✓</span> <span data-i18n="bub1">Prix vérifié : 45 DT</span></div>
+        <div class="bubble b2"><span aria-hidden="true">✍</span> <span data-i18n="bub2">Post prêt en darija</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="fouta" aria-hidden="true"></div>
+
+  <!-- DEMO -->
+  <section id="demo" class="sec">
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="demo_eyebrow">Démo interactive</p>
+      <h2 data-i18n="demo_title">Créer une campagne</h2>
+
+      <ol class="progress" id="progress" aria-label="Étapes"></ol>
+
+      <div class="panel carved" id="wizard" aria-live="polite"></div>
+
+      <div class="working" id="working" hidden>
+        <svg class="star-spin" viewBox="-20 -20 40 40" aria-hidden="true"><path d="M0-18 5-12 12-12 12-5 18 0 12 5 12 12 5 12 0 18-5 12-12 12-12 5-18 0-12-5-12-12-5-12z" fill="#2BA39B"/><path d="M0-9 3-3 9 0 3 3 0 9-3 3-9 0-3-3z" fill="#E3A33B"/></svg>
+        <p class="working-t" data-i18n="working_title">Les agents travaillent…</p>
+        <ol class="live-log" id="liveLog"></ol>
+      </div>
+
+      <div id="result" hidden></div>
+    </div>
+  </section>
+
+  <div class="fouta" aria-hidden="true"></div>
+
+  <!-- HOW -->
+  <section id="how" class="sec sec-tint">
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="how_eyebrow">Architecture IA : multi-agents + RAG</p>
+      <h2 data-i18n="how_title">Trois agents, une base de connaissances, et vous.</h2>
+      <div class="flow">
+        <article class="fcard"><span class="fic" aria-hidden="true">🧭</span><h3 data-i18n="a1">Stratège</h3><p data-i18n="a1_d">Lit votre choix, interroge le catalogue et la base RAG, et définit le plan de campagne.</p></article>
+        <span class="arrow" aria-hidden="true">→</span>
+        <article class="fcard"><span class="fic" aria-hidden="true">✍️</span><h3 data-i18n="a2">Rédacteur</h3><p data-i18n="a2_d">Transforme le plan et les faits trouvés en post : légende, hashtags et appel à l'action.</p></article>
+        <span class="arrow" aria-hidden="true">⇄</span>
+        <article class="fcard"><span class="fic" aria-hidden="true">🔍</span><h3 data-i18n="a3">Contrôleur</h3><p data-i18n="a3_d">Compare chaque promesse avec le catalogue et les documents. Si c'est faux, il renvoie au Rédacteur (2 boucles maximum).</p></article>
+        <span class="arrow" aria-hidden="true">→</span>
+        <article class="fcard you"><span class="fic" aria-hidden="true">🤝</span><h3 data-i18n="a4">Vous, l'artisan</h3><p data-i18n="a4_d">Vous relisez, modifiez et approuvez. Rien n'est publié sans vous.</p></article>
+      </div>
+      <div class="rag carved">
+        <span class="fic" aria-hidden="true">📚</span>
+        <div><h3 data-i18n="rag_t">Base de connaissances (RAG)</h3><p data-i18n="rag_d">Charte de marque, histoire de l'artisan, conditions de livraison et règles d'offres : découpées en passages, transformées en vecteurs (embeddings) et cherchées par le sens dans une base vectorielle. Les agents n'utilisent que ces sources et le catalogue.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="fouta" aria-hidden="true"></div>
+
+  <!-- ATELIER -->
+  <section id="atelier" class="sec">
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="atelier_eyebrow">Données de la démo (fictives)</p>
+      <h2 data-i18n="atelier_title">La base de l'atelier</h2>
+      <p class="lead" data-i18n="atelier_lead">Ce que les agents ont le droit d'utiliser : le catalogue et 4 documents. Tout le reste doit être demandé à l'artisan.</p>
+      <div class="tabs" id="kbTabs" role="tablist"></div>
+      <div id="kb"></div>
+    </div>
+  </section>
+
+  <div class="fouta" aria-hidden="true"></div>
+
+  <!-- PROJET -->
+  <section id="projet" class="sec sec-tint">
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="projet_eyebrow">Marketing Digital & IA · Chapitre 2</p>
+      <h2 data-i18n="projet_title">Le projet en 7 étapes</h2>
+      <ol class="steps7" id="steps7"></ol>
+      <div class="cta">
+        <a class="btn btn-blue" href="https://github.com/larnibo/Portfolio/blob/main/projet/ArtisanBoost_7_etapes.pdf" target="_blank" rel="noopener"><span aria-hidden="true">📄</span> <span data-i18n="pdf_long">Dossier complet (PDF)</span></a>
+        <a class="btn btn-terra" href="https://github.com/larnibo/Portfolio/blob/main/projet/ArtisanBoost_7_etapes_court.pdf" target="_blank" rel="noopener"><span aria-hidden="true">📄</span> <span data-i18n="pdf_short">Version courte (PDF)</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot zellij">
+  <div class="wrap foot-in">
+    <p><b>ArtisanBoost</b> · <span data-i18n="foot1">Projet Marketing Digital & IA · ESSECT 2026 · Mohamed Taha Soltani</span></p>
+    <p class="small" data-i18n="foot2">Données fictives pour la démonstration. Le contenu généré par IA doit toujours être relu par l'artisan.</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
