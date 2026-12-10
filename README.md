@@ -4,7 +4,9 @@ Terminal-style portfolio of a 2nd-year Informatique de gestion student and web d
 
 ## 🔗 Live portfolio
 
-**👉 https://larnibo.github.io/portfolio/**
+**👉 https://taha-soltani.vercel.app**
+
+Also on GitHub Pages: https://larnibo.github.io/Portfolio/
 
 ## Projects
 
